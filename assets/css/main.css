@@ -14,6 +14,7 @@
   --twine:      #9C7A44;
   --ok:         #3f8f5e;
   --run:        #8a5fb0;
+  --plate:      transparent;   /* behind the university logos */
 
   --prose: 820px;
   --gutter: clamp(16px, 4vw, 40px);
@@ -22,8 +23,11 @@
   --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 }
 
+/* Dark follows the system setting, unless a host page that embeds the site
+   (a claude.ai preview) sets data-theme on the root; the two blocks carry the
+   same values. */
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-theme="light"]) {
     --bg:         #17171a;
     --panel:      #1f1f23;
     --panel-2:    #1b1b1f;
@@ -35,7 +39,24 @@
     --twine:      #d8b87e;
     --ok:         #6fca90;
     --run:        #c39bf0;
+    --plate:      #ffffff;
+    color-scheme: dark;
   }
+}
+:root[data-theme="dark"] {
+  --bg:         #17171a;
+  --panel:      #1f1f23;
+  --panel-2:    #1b1b1f;
+  --line:       #313136;
+  --fg:         #ececee;
+  --fg-mid:     #b0b0b6;
+  --fg-dim:     #7d7d85;
+  --red:        #e2757a;
+  --twine:      #d8b87e;
+  --ok:         #6fca90;
+  --run:        #c39bf0;
+  --plate:      #ffffff;
+  color-scheme: dark;
 }
 
 * { box-sizing: border-box; }
@@ -216,6 +237,11 @@ pre code { background: none; border: 0; padding: 0; font-size: inherit; }
   border: 1px solid var(--line); background: var(--panel);
 }
 .person b { display: block; font-size: 16.5px; font-weight: 600; letter-spacing: -.01em; }
+.person b a {
+  color: inherit; text-decoration: underline;
+  text-decoration-color: var(--line); text-underline-offset: 3px;
+}
+.person b a:hover { text-decoration-color: var(--red); }
 .person span { display: block; font-size: 14px; color: var(--fg-dim); }
 
 /* The plate stays invisible on white and turns white in dark mode, so every
@@ -223,9 +249,9 @@ pre code { background: none; border: 0; padding: 0; font-size: inherit; }
 .uni {
   place-self: center; display: block; max-width: 100%;
   padding: 8px 12px; border-radius: 10px;
+  background: var(--plate);
 }
 .uni img { display: block; width: auto; max-width: 100%; object-fit: contain; }
-@media (prefers-color-scheme: dark) { .uni { background: #fff; } }
 
 @media (max-width: 560px) {
   .team-grid { gap: 18px 8px; }

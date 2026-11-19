@@ -14,7 +14,7 @@
     <img src="{{ .RelPermalink }}" width="160" height="160" alt="" aria-hidden="true" loading="lazy">
     {{ end }}
     {{ end }}
-    <b>{{ $m.given }} {{ $m.family }}</b>
+    <b>{{ with $m.url }}<a href="{{ . }}">{{ $m.given }} {{ $m.family }}</a>{{ else }}{{ $m.given }} {{ $m.family }}{{ end }}</b>
     <span>({{ $m.role }}{{ with $m.affiliation }}, {{ . }}{{ end }})</span>
   </div>
   {{ end }}

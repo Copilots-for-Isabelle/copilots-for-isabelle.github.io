@@ -36,7 +36,8 @@ static/images/               the Isabelle logo, light and dark; logos/ the unive
   is set in the accent red; `lead` is the line under it; the body is the Overview.
 - **Team**: one `[[members]]` per person in `data/team.toml`, with `given`,
   `family`, `role` (`investigator` or `researcher`), `affiliation` (short:
-  `Sheffield`, `Copenhagen`, ...) and `photo`, a file in `assets/images/team/`.
+  `Sheffield`, `Copenhagen`, ...), `photo`, a file in `assets/images/team/`,
+  and `url`, the homepage the name links to.
   The caption reads "Given Family" and under it "(role, affiliation)". Everyone is shown the same way, in one list sorted by
   family name, whatever the order in the file or the role. Hugo crops each photo
   to a square around the face (`Smart` anchor) and converts it to WebP; if a crop

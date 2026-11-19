@@ -4,6 +4,7 @@ family = "Abdulaziz"
 role = "investigator"
 affiliation = "King’s College London"
 photo = "abdulaziz.webp"
+url = "https://mabdula.github.io/"
 
 [[members]]
 given = "Kevin"
@@ -11,6 +12,7 @@ family = "Kappelmann"
 role = "researcher"
 affiliation = "Sheffield"
 photo = "kappelmann.jpg"
+url = "https://sheffield.ac.uk/cs/people/research-staff/kevin-kappelmann"
 
 [[members]]
 given = "Andrei"
@@ -18,6 +20,7 @@ family = "Popescu"
 role = "investigator"
 affiliation = "Sheffield"
 photo = "popescu.jpg"
+url = "https://www.andreipopescu.uk/"
 
 [[members]]
 given = "Maximilian"
@@ -25,6 +28,7 @@ family = "Schäffeler"
 role = "researcher"
 affiliation = "King’s College London"
 photo = "schaeffeler.jpg"
+url = "https://kclpure.kcl.ac.uk/portal/en/persons/maximilian-schaffeler"
 
 [[members]]
 given = "Lukas"
@@ -32,6 +36,7 @@ family = "Stevens"
 role = "researcher"
 affiliation = "Copenhagen"
 photo = "stevens.jpg"
+url = "https://www.ku.dk/di/en/employees/927179"
 
 [[members]]
 given = "Dmitriy"
@@ -39,3 +44,4 @@ family = "Traytel"
 role = "investigator"
 affiliation = "Copenhagen"
 photo = "traytel.webp"
+url = "https://traytel.bitbucket.io/"
