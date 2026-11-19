@@ -1,4 +1,26 @@
 [[entries]]
+authors = ["Basil Fürer", "Dmitriy Traytel"]
+title = "Tokenization, Indentation-Sensitive Grammars & Executable Recognizers"
+venue = "Arch. Formal Proofs 2026"
+date = "2026-11-13"
+url = "https://www.isa-afp.org/entries/TIGER_Lexer_Parser.html"
+
+[[entries]]
+authors = ["Dmitriy Traytel"]
+title = "A Summer with Claude and Relative Arbitrage"
+venue = "Machine Logic, Lawrence C. Paulson’s blog"
+date = "2026-10-26"
+url = "https://lawrencecpaulson.github.io/2026/10/26/Relative_arbitrage.html"
+
+[[entries]]
+authors = ["Srđan Krstić", "Dmitriy Traytel"]
+title = "From Harbin with Love: Freezing MFOTL"
+venue = "Festschrift in Honour of David Basin’s 65th Birthday"
+note = "To appear in LNCS"
+date = "2026-08-15"
+url = "https://krledmno1.github.io/2026/08/15/feschi2026.html"
+
+[[entries]]
 authors = ["Kevin Kappelmann"]
 title = "PIDE MCP: Connecting AI Agents to Isabelle"
 venue = "Workshop on Artificial Intelligence for Mathematics at the 19th Conference on Intelligent Computer Mathematics"
