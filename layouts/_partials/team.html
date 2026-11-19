@@ -1,0 +1,22 @@
+{{ with sort hugo.Data.team.members "family" }}
+<h2 class="list-head" id="team">Team</h2>
+<div class="team-grid">
+  {{ range hugo.Data.universities.entries }}
+  <a class="uni" href="{{ .url }}"
+     style="grid-area: {{ .row }} / {{ .column }} / span {{ .rows | default 1 }} / span {{ .columns | default 1 }}">
+    <img src="{{ printf "images/logos/%s" .logo | relURL }}" alt="{{ .name }}" style="height: {{ .height }}px">
+  </a>
+  {{ end }}
+  {{ range $i, $m := . }}
+  <div class="person" style="grid-area: {{ add 2 (div $i 3) }} / {{ add 2 (mod $i 3) }}">
+    {{ with resources.Get (printf "images/team/%s" $m.photo) }}
+    {{ with .Process (printf "fill 320x320 %s webp q85" ($m.anchor | default "Smart")) }}
+    <img src="{{ .RelPermalink }}" width="160" height="160" alt="" aria-hidden="true" loading="lazy">
+    {{ end }}
+    {{ end }}
+    <b>{{ $m.given }} {{ $m.family }}</b>
+    <span>({{ $m.role }}{{ with $m.affiliation }}, {{ . }}{{ end }})</span>
+  </div>
+  {{ end }}
+</div>
+{{ end }}

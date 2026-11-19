@@ -1,0 +1,30 @@
+# Each logo sits on the team grid next to its people. The people fill rows 2-3,
+# columns 2-4, in alphabetical order; row 1 is above them, column 1 to their
+# left, row 4 below. If the team changes, move the logos here to match.
+
+[[entries]]
+name = "University of Sheffield"
+url = "https://www.sheffield.ac.uk"
+logo = "sheffield.svg"
+height = 54
+row = 1
+column = 3
+columns = 2
+
+[[entries]]
+name = "King’s College London"
+url = "https://www.kcl.ac.uk"
+logo = "kings-college-london.svg"
+height = 84
+row = 2
+column = 1
+rows = 2
+
+[[entries]]
+name = "University of Copenhagen"
+url = "https://www.ku.dk/en"
+logo = "copenhagen.svg"
+height = 40
+row = 4
+column = 3
+columns = 2

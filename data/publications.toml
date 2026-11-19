@@ -1,0 +1,35 @@
+[[entries]]
+authors = ["Kevin Kappelmann"]
+title = "PIDE MCP: Connecting AI Agents to Isabelle"
+venue = "Workshop on Artificial Intelligence for Mathematics at the 19th Conference on Intelligent Computer Mathematics"
+date = "2026-09-14"
+url = "https://hal.science/hal-05748384"
+
+[[entries]]
+authors = [
+  "Kevin Kappelmann",
+  "Maximilian Schäffeler",
+  "Lukas Stevens",
+  "Mohammad Abdulaziz",
+  "Andrei Popescu",
+  "Dmitriy Traytel",
+]
+title = "Type Annotations with Roundtrip Property"
+venue = "Arch. Formal Proofs 2026"
+date = "2026-05-12"
+url = "https://www.isa-afp.org/entries/Printing_Parsing_Roundtrip.html"
+
+[[entries]]
+authors = [
+  "Kevin Kappelmann",
+  "Maximilian Schäffeler",
+  "Lukas Stevens",
+  "Mohammad Abdulaziz",
+  "Andrei Popescu",
+  "Dmitriy Traytel",
+]
+title = "Just Type It in Isabelle! AI Agents Drafting, Mechanizing, and Generalizing from Human Hints"
+venue = "CoRR abs/2604.15713"
+note = "To appear in the Festschrift dedicated to Larry Paulson’s 70th birthday, LNCS"
+date = "2026-04-17"
+url = "https://arxiv.org/abs/2604.15713"

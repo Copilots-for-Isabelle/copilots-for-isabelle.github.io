@@ -1,0 +1,35 @@
+baseURL = "https://copilots-for-isabelle.github.io/"
+locale = "en-US"
+title = "Copilots for Isabelle"
+
+disableKinds = ["taxonomy", "term", "rss"]
+enableRobotsTXT = true
+enableGitInfo = true
+
+[params]
+description = "Learning logical structure for a better proving experience in the Isabelle proof assistant."
+github = "https://github.com/Copilots-for-Isabelle"
+funder = "https://www.renaissancephilanthropy.org/copilots-for-isabelle-learning-logical-structure-for-a-better-proving-experience"
+
+[[menus.main]]
+name = "Overview"
+url = "/#overview"
+weight = 10
+
+[[menus.main]]
+name = "Team"
+url = "/#team"
+weight = 20
+
+[[menus.main]]
+name = "Publications"
+url = "/#publications"
+weight = 30
+
+[[menus.main]]
+name = "GitHub"
+url = "https://github.com/Copilots-for-Isabelle"
+weight = 40
+
+[markup.highlight]
+noClasses = false

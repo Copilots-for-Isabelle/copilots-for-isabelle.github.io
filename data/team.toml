@@ -1,0 +1,41 @@
+[[members]]
+given = "Mohammad"
+family = "Abdulaziz"
+role = "investigator"
+affiliation = "King’s College London"
+photo = "abdulaziz.webp"
+
+[[members]]
+given = "Kevin"
+family = "Kappelmann"
+role = "researcher"
+affiliation = "Sheffield"
+photo = "kappelmann.jpg"
+
+[[members]]
+given = "Andrei"
+family = "Popescu"
+role = "investigator"
+affiliation = "Sheffield"
+photo = "popescu.jpg"
+
+[[members]]
+given = "Maximilian"
+family = "Schäffeler"
+role = "researcher"
+affiliation = "King’s College London"
+photo = "schaeffeler.jpg"
+
+[[members]]
+given = "Lukas"
+family = "Stevens"
+role = "researcher"
+affiliation = "Copenhagen"
+photo = "stevens.jpg"
+
+[[members]]
+given = "Dmitriy"
+family = "Traytel"
+role = "investigator"
+affiliation = "Copenhagen"
+photo = "traytel.webp"

@@ -1,0 +1,16 @@
+<header class="site-head">
+  <a class="brand" href="{{ "/" | relURL }}">
+    <picture>
+      <source srcset="{{ "images/isabelle-dark.svg" | relURL }}" media="(prefers-color-scheme: dark)">
+      <img src="{{ "images/isabelle.svg" | relURL }}" alt="" aria-hidden="true" width="40" height="35">
+    </picture>
+    <span>{{ site.Title }}</span>
+  </a>
+  {{ with site.Menus.main }}
+  <nav aria-label="Site">
+    {{ range . }}
+    <a href="{{ .URL }}"{{ if $.IsMenuCurrent "main" . }} aria-current="page"{{ end }}>{{ .Name }}</a>
+    {{ end }}
+  </nav>
+  {{ end }}
+</header>

@@ -1,0 +1,23 @@
+{{ with hugo.Data.publications.entries }}
+<h2 class="list-head" id="publications">Publications and Formal Developments</h2>
+<ul class="pubs">
+  {{ range sort . "date" "desc" }}
+  {{ $authors := slice }}
+  {{ range .authors }}
+    {{ $parts := split . " " }}
+    {{ $short := slice }}
+    {{ range first (sub (len $parts) 1) $parts }}
+      {{ $short = $short | append (printf "%s." (substr . 0 1)) }}
+    {{ end }}
+    {{ $short = $short | append (index $parts (sub (len $parts) 1)) }}
+    {{ $authors = $authors | append (delimit $short " ") }}
+  {{ end }}
+  <li>
+    {{ if .url }}<a class="pub-title" href="{{ .url }}">{{ .title }}</a>{{ else }}<b class="pub-title">{{ .title }}</b>{{ end }}
+    <span class="pub-authors">{{ delimit $authors ", " }}</span>
+    <span class="pub-venue">{{ .venue }} ({{ substr .date 0 4 }})</span>
+    {{ with .note }}<span class="pub-venue">{{ . }}</span>{{ end }}
+  </li>
+  {{ end }}
+</ul>
+{{ end }}

@@ -1,0 +1,12 @@
+{{ define "main" }}
+<section class="hero">
+  <h1>{{ with .Params.heading }}{{ . | markdownify }}{{ else }}{{ .Title }}{{ end }}</h1>
+  {{ with .Params.lead }}<p class="sub">{{ . | markdownify }}</p>{{ end }}
+</section>
+<h2 class="list-head" id="overview">Overview</h2>
+<div class="prose">
+  {{ .Content }}
+</div>
+{{ partial "team.html" . }}
+{{ partial "publications.html" . }}
+{{ end }}
