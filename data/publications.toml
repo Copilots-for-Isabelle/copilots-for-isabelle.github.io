@@ -1,4 +1,19 @@
 [[entries]]
+authors = ["Mohammad Abdulaziz", "Thomas Ammer", "Adem Rimpapa", "Peter Lammich"]
+title = "IsaGraphLib: Formally Verified Efficient Graph Algorithms in Isabelle/HOL"
+venue = "CoRR abs/2611.20039"
+date = "2026-11-15"
+url = "https://arxiv.org/abs/2611.20039"
+
+[[entries]]
+authors = ["Mohammad Abdulaziz", "Thomas Ammer"]
+title = "Fast and Trustworthy Minimum Cost Flows"
+venue = "DIMACS Flows 2.0"
+note = "To appear in OASIcs, vol. 149"
+date = "2026-11-19"
+url = "https://mabdula.github.io/papers/fast_and_trustworthy_mcfs.pdf"
+
+[[entries]]
 authors = ["Basil Fürer", "Dmitriy Traytel"]
 title = "Tokenization, Indentation-Sensitive Grammars & Executable Recognizers"
 venue = "Arch. Formal Proofs 2026"
@@ -55,3 +70,10 @@ venue = "CoRR abs/2604.15713"
 note = "To appear in the Festschrift dedicated to Larry Paulson’s 70th birthday, LNCS"
 date = "2026-04-17"
 url = "https://arxiv.org/abs/2604.15713"
+
+[[entries]]
+authors = ["David Wang", "Mohammad Abdulaziz"]
+title = "Formally Verified Certification of Unsolvability of Temporal Planning Problems"
+venue = "CoRR abs/2510.10189"
+date = "2025-10-11"
+url = "https://arxiv.org/abs/2510.10189"
