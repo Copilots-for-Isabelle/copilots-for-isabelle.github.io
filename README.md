@@ -35,8 +35,8 @@ static/images/               the Isabelle logo, light and dark; logos/ the unive
 - **Home page**: `content/_index.md`. `heading` may mark a word with `*...*`, which
   is set in the accent red; `lead` is the line under it; the body is the Overview.
 - **Team**: one `[[members]]` per person in `data/team.toml`, with `given`,
-  `family`, `role` (`investigator` or `researcher`), `affiliation` (short:
-  `Sheffield`, `Copenhagen`, ...), `photo`, a file in `assets/images/team/`,
+  `family`, `role` (`investigator` or `researcher`), `affiliation`
+  (`University of Sheffield`, ...), `photo`, a file in `assets/images/team/`,
   and `url`, the homepage the name links to.
   The caption reads "Given Family" and under it "(role, affiliation)". Everyone is shown the same way, in one list sorted by
   family name, whatever the order in the file or the role. Hugo crops each photo
@@ -44,6 +44,9 @@ static/images/               the Isabelle logo, light and dark; logos/ the unive
   goes wrong, set `anchor` on that person to one of Hugo's anchors (`Top`,
   `Center`, `Left`, ...). Photos must carry no metadata (camera, location):
   strip it with `exiftool -all= -tagsfromfile @ -icc_profile` before committing.
+- **Past interns**: one `[[interns]]` each in `data/team.toml`, with `given`, `family`
+  and optionally `url`. They are listed by name under "Past Interns", below the team
+  grid, sorted by family name.
 - **University logos** sit on the team grid next to their people, placed by
   `row`, `column` and optional `rows`/`columns` spans in `data/universities.toml`.
   The people fill rows 2-3, columns 2-4, alphabetically; row 1 is above them,

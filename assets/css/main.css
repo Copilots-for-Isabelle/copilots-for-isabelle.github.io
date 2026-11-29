@@ -253,6 +253,21 @@ pre code { background: none; border: 0; padding: 0; font-size: inherit; }
 }
 .uni img { display: block; width: auto; max-width: 100%; object-fit: contain; }
 
+.team-sub {
+  margin: clamp(26px, 4vw, 38px) 0 4px;
+  font-size: 20px; font-weight: 600; letter-spacing: -.005em;
+}
+.interns {
+  display: flex; flex-wrap: wrap; gap: 6px 28px;
+  max-width: var(--prose); margin: 0; padding: 0; list-style: none;
+  font-size: 16.5px; font-weight: 600; letter-spacing: -.01em;
+}
+.interns a {
+  color: inherit; text-decoration: underline;
+  text-decoration-color: var(--line); text-underline-offset: 3px;
+}
+.interns a:hover { text-decoration-color: var(--red); }
+
 @media (max-width: 560px) {
   .team-grid { gap: 18px 8px; }
   .person b { font-size: 14px; }

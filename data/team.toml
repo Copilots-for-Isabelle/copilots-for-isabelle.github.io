@@ -45,3 +45,14 @@ role = "investigator"
 affiliation = "University of Copenhagen"
 photo = "traytel.webp"
 url = "https://traytel.bitbucket.io/"
+
+# Past interns: listed under the team grid by name only, sorted by family name;
+# url is optional.
+[[interns]]
+given = "Kaveh"
+family = "Aryan"
+url = "https://www.alphaxiv.org/@kaveh-aryan"
+
+[[interns]]
+given = "Basil"
+family = "Fürer"

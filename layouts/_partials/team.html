@@ -19,4 +19,12 @@
   </div>
   {{ end }}
 </div>
+{{ with hugo.Data.team.interns }}
+<h3 class="team-sub">Past Interns</h3>
+<ul class="interns">
+  {{ range $p := sort . "family" }}
+  <li>{{ with $p.url }}<a href="{{ . }}">{{ $p.given }} {{ $p.family }}</a>{{ else }}{{ $p.given }} {{ $p.family }}{{ end }}</li>
+  {{ end }}
+</ul>
+{{ end }}
 {{ end }}
